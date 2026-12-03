@@ -1,0 +1,32 @@
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Sensitive Environment Configurations
+.env
+
+# User Uploaded Documents & Generated Reports (Keep sample fixtures tracked)
+uploads/*
+!uploads/.gitkeep
+!uploads/sample_*
+reports/*
+!reports/.gitkeep
+
+# Operating System & IDE Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# CrewAI local caches
+.crewai/
+.localappdata/
