@@ -1,0 +1,38 @@
+Job Title: Senior AI & Full-Stack Solutions Engineer
+Company: CloudScale Innovations Inc.
+Location: Remote / Austin, TX
+Employment Type: Full-Time
+
+About CloudScale Innovations:
+CloudScale Innovations is a pioneering enterprise software company building next-generation AI-assisted productivity and automation platforms. We are seeking a talented, proactive Senior AI & Full-Stack Solutions Engineer to help architect, develop, and scale our core intelligent services.
+
+Role & Responsibilities:
+- Architect, build, and maintain high-performance backend microservices using Python and FastAPI.
+- Design and implement modern, responsive user interfaces using React and TypeScript.
+- Lead the architectural integration of local LLMs, AI agents, and orchestration pipelines for enterprise workflow automation.
+- Containerize and orchestrate distributed applications using Docker and Kubernetes.
+- Design, optimize, and maintain relational database schemas in PostgreSQL.
+- Establish robust automated CI/CD deployment pipelines, automated testing suites, and observability monitoring.
+- Collaborate closely with product managers, UX designers, and ML researchers to convert complex product requirements into robust, maintainable code.
+
+Required Qualifications & Mandatory Skills:
+- 3+ years of professional software development experience in production environments.
+- Strong proficiency in Python backend engineering and modern REST API development (e.g., FastAPI, Flask).
+- Strong proficiency in frontend development with React and modern JavaScript / TypeScript.
+- Hands-on experience with Docker containerization and relational databases (PostgreSQL preferred).
+- Proficiency with version control using Git and collaborative pull-request workflows.
+- Bachelor's degree in Computer Science, Software Engineering, or equivalent practical experience.
+
+Preferred Qualifications & Skills:
+- Experience building autonomous agent workflows using CrewAI, LangChain, or similar agentic frameworks.
+- Experience with Kubernetes orchestration, Helm charts, and cloud infrastructure on AWS.
+- Experience with local LLM runtimes (e.g., Ollama, vLLM, llama.cpp).
+- Familiarity with Redis caching and asynchronous message queues.
+- Demonstrated experience building and maintaining automated CI/CD pipelines (GitHub Actions, GitLab CI).
+- Strong communication skills and enthusiasm for mentoring and peer code reviews.
+
+What We Offer:
+- Competitive compensation and equity package.
+- Flexible remote-first work environment.
+- Annual learning & development stipend for conferences and certifications.
+- Comprehensive health, dental, and retirement benefits.
